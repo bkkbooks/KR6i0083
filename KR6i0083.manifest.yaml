@@ -1,0 +1,1312 @@
+canonical_identifier: bkk:krp/KR6i0083/v1
+canonical_location: https://kanripo.org/bkk/KR6i0083/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 淨名玄論
+  identifiers:
+    alt_id:
+    - T38n1780
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T38/T38n1780.xml
+    old_id: T38n1780
+  edition:
+    short: bkk
+editions:
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0083_000.yaml, hash: 'sha256:5288eee818efdb8d5cdd844e8fccf861dfea1226732988473ef1998b7e800342'}
+  - {seq: 1, filename: KR6i0083_001.yaml, hash: 'sha256:d38700ef09037a81757367350bf8362bf529bed7f4c03a48e9f98185cfa76be2'}
+  - {seq: 2, filename: KR6i0083_002.yaml, hash: 'sha256:b3702533a3c799e89d095ae0c97519f153aeacf21db25e8ddd2a2bd51ba6ee9e'}
+  - {seq: 3, filename: KR6i0083_003.yaml, hash: 'sha256:dc7291387159cee07a39b320e93215b15bf286669ef94ff209ce6cc97b640d5c'}
+  - {seq: 4, filename: KR6i0083_004.yaml, hash: 'sha256:4b8db39cae090ed610f8ca98fe1ca05d353fe0f47869ff0916993a922d8d4c5a'}
+  - {seq: 5, filename: KR6i0083_005.yaml, hash: 'sha256:6cf56b4c56db5926ec18cd6e4cf082153a607421cfe4778063e4d9d059802229'}
+  - {seq: 6, filename: KR6i0083_006.yaml, hash: 'sha256:153da7a039f2d7cb0b61ae41c249839e0fe66b78ef95b2a68c52ebfb6f4cf312'}
+  - {seq: 7, filename: KR6i0083_007.yaml, hash: 'sha256:a5aa2ec460ffbfe0042df20d814a1a27e3eff439dce693d3b42f020fd40c7346'}
+  - {seq: 8, filename: KR6i0083_008.yaml, hash: 'sha256:dd9c80db702bb3838410e809356d08e77ad90b70d99ef98cb0a0b12f1e74864c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0083_001.markers.yaml, hash: 'sha256:91837b3d51e1782a752161a29c367aa335ad292d8ba0a174d662475b545ace5f'}
+  - {seq: 2, role: markers, filename: assets/KR6i0083_002.markers.yaml, hash: 'sha256:562b8e2a9a9422323b0bbcb0a7986d2e9cb761a5085e5a58e569c45249384e88'}
+  - {seq: 3, role: markers, filename: assets/KR6i0083_003.markers.yaml, hash: 'sha256:3189d5f7cd84d4b1d437cbeece4392c566a80249f6046d8afc97905a93fc84c7'}
+  - {seq: 4, role: markers, filename: assets/KR6i0083_004.markers.yaml, hash: 'sha256:3c01426dcb9b164fca553215dfd867a22239aa0da14d5cf276625674bc6ec104'}
+  - {seq: 5, role: markers, filename: assets/KR6i0083_005.markers.yaml, hash: 'sha256:7bfe3c7a7c819c05f0f444189eebdf4de823efaf3b4e81cc2e4c2aff5125a27e'}
+  - {seq: 6, role: markers, filename: assets/KR6i0083_006.markers.yaml, hash: 'sha256:a47602d2512b3e30a5462353ad7fe93559835973796817b3f76f717933a35643'}
+  - {seq: 7, role: markers, filename: assets/KR6i0083_007.markers.yaml, hash: 'sha256:49eea46e81ce1880d460fcae35e174178a673c647d35910b552e4d5470b68ce0'}
+  - {seq: 8, role: markers, filename: assets/KR6i0083_008.markers.yaml, hash: 'sha256:f979fdec970a7d16c1566e6a5a69bf10608e4a2e89b70f48e6bde28c4fdf0322'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 14297
+  label: 淨名玄論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-1
+    span:
+    - body
+    - 200
+    - 200
+  label: 1 釋名題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-2
+    span:
+    - body
+    - 221
+    - 221
+  label: 1 總釋名
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-3
+    span:
+    - body
+    - 242
+    - 242
+  label: 1 前總釋名
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-4
+    span:
+    - body
+    - 571
+    - 571
+  label: 2 釋立名本
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-5
+    span:
+    - body
+    - 631
+    - 631
+  label: 1 教廣為三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-6
+    span:
+    - body
+    - 641
+    - 641
+  label: 1 維摩詰不思議解脫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-7
+    span:
+    - body
+    - 1721
+    - 1721
+  label: 2 約人釋三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-8
+    span:
+    - body
+    - 1956
+    - 1956
+  label: 3 約三慧釋三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-9
+    span:
+    - body
+    - 2126
+    - 2126
+  label: 4 就三位釋三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-10
+    span:
+    - body
+    - 2230
+    - 2230
+  label: 5 就三忍釋三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-11
+    span:
+    - body
+    - 2335
+    - 2335
+  label: 6 約治病辨三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-12
+    span:
+    - body
+    - 2779
+    - 2779
+  label: 7 就三法釋三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-13
+    span:
+    - body
+    - 3021
+    - 3021
+  label: 8 約三句明三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-14
+    span:
+    - body
+    - 3117
+    - 3117
+  label: 9 約三絕釋三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-15
+    span:
+    - body
+    - 3305
+    - 3305
+  label: 10 約攝法以釋三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-16
+    span:
+    - body
+    - 4333
+    - 4333
+  label: 2 二會二為二論不二門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-17
+    span:
+    - body
+    - 4949
+    - 4949
+  label: 3 三次會二歸一門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-18
+    span:
+    - body
+    - 5168
+    - 5168
+  label: 4 四次泯一以歸絕門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-19
+    span:
+    - body
+    - 5241
+    - 5241
+  label: 5 五同異門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-20
+    span:
+    - body
+    - 6359
+    - 6359
+  label: 1 前明單四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-21
+    span:
+    - body
+    - 6488
+    - 6488
+  label: 2 佛滅度後
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-22
+    span:
+    - body
+    - 6858
+    - 6858
+  label: 3 明即世所行塵識四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-23
+    span:
+    - body
+    - 7117
+    - 7117
+  label: 4 複論四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-24
+    span:
+    - body
+    - 7315
+    - 7315
+  label: 5 明重複四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-25
+    span:
+    - body
+    - 7614
+    - 7614
+  label: 6 明鑒深四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-26
+    span:
+    - body
+    - 7789
+    - 7789
+  label: 7 明絕四句
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-27
+    span:
+    - body
+    - 8015
+    - 8015
+  label: 8 明四句絕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-28
+    span:
+    - body
+    - 8144
+    - 8144
+  label: 9 明一句絕
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-29
+    span:
+    - body
+    - 8322
+    - 8322
+  label: 10 明絕一假有
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-30
+    span:
+    - body
+    - 8661
+    - 8661
+  label: 6 迷悟門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-31
+    span:
+    - body
+    - 11876
+    - 11876
+  label: 7 七釋入門義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-32
+    span:
+    - body
+    - 12971
+    - 12971
+  label: 8 攝法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-33
+    span:
+    - body
+    - 13775
+    - 13775
+  label: 9 體用門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0083_T_001-mulu-34
+    span:
+    - body
+    - 14120
+    - 14120
+  label: 10 共釋門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6517
+  label: 淨名玄論卷第二名題中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 3 後釋本名門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-2
+    span:
+    - body
+    - 88
+    - 88
+  label: 1 總論眾教
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-3
+    span:
+    - body
+    - 126
+    - 126
+  label: 1 立名不同門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-4
+    span:
+    - body
+    - 587
+    - 587
+  label: 2 論立名轉不轉門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-5
+    span:
+    - body
+    - 714
+    - 714
+  label: 3 論標題意門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-6
+    span:
+    - body
+    - 901
+    - 901
+  label: 4 論立名具義
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-7
+    span:
+    - body
+    - 1607
+    - 1607
+  label: 5 論人法不同門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-8
+    span:
+    - body
+    - 1935
+    - 1935
+  label: 2 別敘此經
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-9
+    span:
+    - body
+    - 1962
+    - 1962
+  label: 1 總釋人法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-10
+    span:
+    - body
+    - 2849
+    - 2849
+  label: 2 別釋人門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-11
+    span:
+    - body
+    - 2874
+    - 2874
+  label: 1 釋名門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-12
+    span:
+    - body
+    - 2978
+    - 2978
+  label: 2 因無因門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-13
+    span:
+    - body
+    - 4328
+    - 4328
+  label: 3 論德位門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0083_T_002-mulu-14
+    span:
+    - body
+    - 6151
+    - 6151
+  label: 4 論現生門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 11403
+  label: 淨名玄論卷第三名題下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 3 別釋法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-2
+    span:
+    - body
+    - 23
+    - 23
+  label: 1 釋不思議門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-3
+    span:
+    - body
+    - 53
+    - 53
+  label: 1 來意
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-4
+    span:
+    - body
+    - 873
+    - 873
+  label: 2 釋不思議名
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-5
+    span:
+    - body
+    - 2368
+    - 2368
+  label: 3 辨不思議體
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-6
+    span:
+    - body
+    - 5836
+    - 5836
+  label: 4 釋不思議名多少
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-7
+    span:
+    - body
+    - 7741
+    - 7741
+  label: 2 釋解脫門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-8
+    span:
+    - body
+    - 7771
+    - 7771
+  label: 1 名體門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-9
+    span:
+    - body
+    - 8224
+    - 8224
+  label: 2 論因果門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-10
+    span:
+    - body
+    - 9075
+    - 9075
+  label: 3 考得失門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-11
+    span:
+    - body
+    - 10524
+    - 10524
+  label: 4 會教門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-12
+    span:
+    - body
+    - 11086
+    - 11086
+  label: 5 同異門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-13
+    span:
+    - body
+    - 11346
+    - 11346
+  label: 3 後釋法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-14
+    span:
+    - body
+    - 11403
+    - 11403
+  label: 2 眾經同異（缺）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0083_T_003-mulu-15
+    span:
+    - body
+    - 11403
+    - 11403
+  label: 3 別論此經（缺）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 10383
+  label: 淨名玄論卷第四宗旨上
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 2 論宗旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: 1 總定宗旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-mulu-3
+    span:
+    - body
+    - 1064
+    - 1064
+  label: 2 別釋二智
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-mulu-4
+    span:
+    - body
+    - 1119
+    - 1119
+  label: 1 翻名門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-mulu-5
+    span:
+    - body
+    - 3550
+    - 3550
+  label: 2 釋名門
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-mulu-6
+    span:
+    - body
+    - 3570
+    - 3570
+  label: 1 釋權實
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-mulu-7
+    span:
+    - body
+    - 4590
+    - 4590
+  label: 2 解大義
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0083_T_004-mulu-8
+    span:
+    - body
+    - 6568
+    - 6568
+  label: 3 正二道門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0083_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 10977
+  label: 淨名玄論卷第五宗旨中
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0083_T_005-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 3 論境智門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0083_T_005-mulu-2
+    span:
+    - body
+    - 2276
+    - 2276
+  label: 4 同異門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0083_T_005-mulu-3
+    span:
+    - body
+    - 5693
+    - 5693
+  label: 5 短長門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0083_T_005-mulu-4
+    span:
+    - body
+    - 6197
+    - 6197
+  label: 6 六智門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0083_T_005-mulu-5
+    span:
+    - body
+    - 6541
+    - 6541
+  label: 7 開合門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0083_T_005-mulu-6
+    span:
+    - body
+    - 7260
+    - 7260
+  label: 8 斷伏門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0083_T_005-mulu-7
+    span:
+    - body
+    - 8862
+    - 8862
+  label: 9 攝智門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 9539
+  label: 淨名玄論卷第六宗旨下
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 10 常無常門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-2
+    span:
+    - body
+    - 1231
+    - 1231
+  label: 11 得失門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-3
+    span:
+    - body
+    - 1341
+    - 1341
+  label: 1 性假門
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-4
+    span:
+    - body
+    - 2918
+    - 2918
+  label: 2 有無門明得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-5
+    span:
+    - body
+    - 3489
+    - 3489
+  label: 3 有本無門明得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-6
+    span:
+    - body
+    - 4036
+    - 4036
+  label: 4 顯道不顯道門明得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-7
+    span:
+    - body
+    - 4234
+    - 4234
+  label: 5 理教門分得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-8
+    span:
+    - body
+    - 6003
+    - 6003
+  label: 6 說不說門明得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-9
+    span:
+    - body
+    - 7792
+    - 7792
+  label: 7 淺深門明得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-10
+    span:
+    - body
+    - 8271
+    - 8271
+  label: 8 理內外門明得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-11
+    span:
+    - body
+    - 8799
+    - 8799
+  label: 9 約有無定性門明得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0083_T_006-mulu-12
+    span:
+    - body
+    - 9065
+    - 9065
+  label: 10 約相待門明得失
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 10046
+  label: 淨名玄論卷第七會處上
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 3 論會處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-2
+    span:
+    - body
+    - 50
+    - 50
+  label: 1 釋會處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-3
+    span:
+    - body
+    - 225
+    - 225
+  label: 1 一文總徵二釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-4
+    span:
+    - body
+    - 846
+    - 846
+  label: 2 別釋會處
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-5
+    span:
+    - body
+    - 1406
+    - 1406
+  label: 3 釋化主
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-6
+    span:
+    - body
+    - 2026
+    - 2026
+  label: 4 釋所化徒眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-7
+    span:
+    - body
+    - 3601
+    - 3601
+  label: 5 辨為菩薩眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-8
+    span:
+    - body
+    - 4436
+    - 4436
+  label: 6 釋第五教門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-9
+    span:
+    - body
+    - 5918
+    - 5918
+  label: 7 別明四會法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-10
+    span:
+    - body
+    - 6654
+    - 6654
+  label: 8 明四會同辨一現疾法
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-11
+    span:
+    - body
+    - 6924
+    - 6924
+  label: 9 四會同明二智法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-12
+    span:
+    - body
+    - 6995
+    - 6995
+  label: 10 辨四會同明因果法
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-13
+    span:
+    - body
+    - 8529
+    - 8529
+  label: 11 四會明二種法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-14
+    span:
+    - body
+    - 8683
+    - 8683
+  label: 12 明四會明三法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-15
+    span:
+    - body
+    - 8845
+    - 8845
+  label: 13 明雖有四會而文有三
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0083_T_007-mulu-16
+    span:
+    - body
+    - 9121
+    - 9121
+  label: 14 明雖有四會但有三時
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 5412
+  label: 淨名玄論卷第八會處下
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 2 淨土門
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-2
+    span:
+    - body
+    - 118
+    - 118
+  label: 敘菩薩佛土二章
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-3
+    span:
+    - body
+    - 880
+    - 880
+  label: 次論二是
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-4
+    span:
+    - body
+    - 1033
+    - 1033
+  label: 別論初章
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-5
+    span:
+    - body
+    - 1266
+    - 1266
+  label: 後明別為物
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-6
+    span:
+    - body
+    - 1813
+    - 1813
+  label: 論報應
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-7
+    span:
+    - body
+    - 2433
+    - 2433
+  label: 論土有無
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-8
+    span:
+    - body
+    - 2771
+    - 2771
+  label: 論二行
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-9
+    span:
+    - body
+    - 3598
+    - 3598
+  label: 論二慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-10
+    span:
+    - body
+    - 3801
+    - 3801
+  label: 論一質異見
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-11
+    span:
+    - body
+    - 4088
+    - 4088
+  label: 明報土一質異見
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0083_T_008-mulu-12
+    span:
+    - body
+    - 4446
+    - 4446
+  label: 論同實異
+  type: mulu
+  level: 1
+hash: sha256:f61b52f7e00fc593ea1890edca6ac291d7859207c75efbe4ecf2bd28159306e3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

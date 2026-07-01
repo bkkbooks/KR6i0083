@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0083/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 淨名玄論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T38/T38n1780.xml
+    old_id: T38n1780
+hash: sha256:5288eee818efdb8d5cdd844e8fccf861dfea1226732988473ef1998b7e800342
